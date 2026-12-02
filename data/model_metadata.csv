@@ -1,0 +1,98 @@
+model,type,official_rank_spearman,official_spearman,year,year_source,family,structure_aware,uses_msa
+AIDO Protein-RAG (16B),Structure & MSA,1,0.518,2024,leaderboard reference,AIDO Protein-RAG,True,True
+VenusREM,Structure & MSA,2,0.518,2024,leaderboard reference,VenusREM,True,True
+ProSST (K=2048),Single sequence & Structure,3,0.507,2024,leaderboard reference,ProSST,True,False
+ProSST (K=4096),Single sequence & Structure,4,0.498,2024,leaderboard reference,ProSST,True,False
+S3F-MSA,Structure & MSA,5,0.496,2024,leaderboard reference,S2F/S3F,True,True
+S2F-MSA,Structure & MSA,6,0.488,2024,leaderboard reference,S2F/S3F,True,True
+ProSST (K=1024),Single sequence & Structure,7,0.485,2024,leaderboard reference,ProSST,True,False
+Protriever,MSA,8,0.479,,,Protriever,False,True
+ESCOTT,Structure & MSA,9,0.476,2024,leaderboard reference,ESCOTT,True,True
+ProSST (K=512),Single sequence & Structure,10,0.471,2024,leaderboard reference,ProSST,True,False
+S3F,Single sequence & Structure,11,0.47,2024,leaderboard reference,S2F/S3F,True,False
+PoET (200M),MSA,12,0.47,2023,leaderboard reference links the NeurIPS 2023 proceedings,PoET (200M),False,True
+ProSST (K=128),Single sequence & Structure,13,0.469,2024,leaderboard reference,ProSST,True,False
+ESM3 open (1.4B),"Single sequence, Structure & Function annotations",14,0.466,2025,leaderboard reference,ESM3 open (1.4B),True,False
+RSALOR,Structure & MSA,15,0.465,2025,leaderboard reference,RSALOR,True,True
+VespaG,Single sequence,16,0.458,2024,leaderboard reference,VespaG,False,False
+SaProt (650M),Single sequence & Structure,17,0.457,2024,leaderboard reference,SaProt,True,False
+TranceptEVE L,MSA,18,0.456,2022,leaderboard reference,TranceptEVE,False,True
+S2F,Single sequence & Structure,19,0.456,2024,leaderboard reference,S2F/S3F,True,False
+GEMME,MSA,20,0.455,2019,leaderboard reference,GEMME,False,True
+TranceptEVE M,MSA,21,0.455,2022,leaderboard reference,TranceptEVE,False,True
+TranceptEVE S,MSA,22,0.452,2022,leaderboard reference,TranceptEVE,False,True
+ProtSSN (ensemble),Single sequence & Structure,23,0.449,2023,leaderboard reference,ProtSSN,True,False
+"ProtSSN (k=20, h=1280)",Single sequence & Structure,24,0.442,2023,leaderboard reference,ProtSSN,True,False
+"ProtSSN (k=20, h=512)",Single sequence & Structure,25,0.44,2023,leaderboard reference,ProtSSN,True,False
+EVE (ensemble),MSA,26,0.439,2021,leaderboard reference,EVE,False,True
+"ProtSSN (k=20, h=768)",Single sequence & Structure,27,0.439,2023,leaderboard reference,ProtSSN,True,False
+ProSST (K=20),Single sequence & Structure,28,0.438,2024,leaderboard reference,ProSST,True,False
+"ProtSSN (k=30, h=512)",Single sequence & Structure,29,0.438,2023,leaderboard reference,ProtSSN,True,False
+"ProtSSN (k=30, h=768)",Single sequence & Structure,30,0.438,2023,leaderboard reference,ProtSSN,True,False
+"ProtSSN (k=30, h=1280)",Single sequence & Structure,31,0.437,2023,leaderboard reference,ProtSSN,True,False
+VESPA,Single sequence,32,0.435,2021,leaderboard reference,VESPA,False,False
+Tranception L,MSA,33,0.434,2022,leaderboard reference,Tranception,False,True
+"ProtSSN (k=10, h=1280)",Single sequence & Structure,34,0.433,2023,leaderboard reference,ProtSSN,True,False
+EVE (single),MSA,35,0.432,2021,leaderboard reference,EVE,False,True
+MSA Transformer (ensemble),MSA,36,0.432,2021,leaderboard reference,MSA Transformer,False,True
+"ProtSSN (k=10, h=512)",Single sequence & Structure,37,0.43,2023,leaderboard reference,ProtSSN,True,False
+Tranception M,MSA,38,0.428,2022,leaderboard reference,Tranception,False,True
+SiteRM,MSA,39,0.424,2024,leaderboard reference,SiteRM,False,True
+ESM-IF1,Structure,40,0.422,2022,leaderboard reference,ESM-IF1,True,False
+"ProtSSN (k=10, h=768)",Single sequence & Structure,41,0.422,2023,leaderboard reference,ProtSSN,True,False
+DeepSequence (ensemble),MSA,42,0.419,2018,leaderboard reference,DeepSequence,False,True
+Tranception S,MSA,43,0.418,2022,leaderboard reference,Tranception,False,True
+MSA Transformer (single),MSA,44,0.417,2021,leaderboard reference,MSA Transformer,False,True
+ESM2 (650M),Single sequence,45,0.414,2023,leaderboard reference,ESM2,False,False
+DeepSequence (single),MSA,46,0.407,2018,leaderboard reference,DeepSequence,False,True
+ESM-1v (ensemble),Single sequence,47,0.407,2021,leaderboard reference,ESM-1v,False,False
+SaProt (35M),Single sequence & Structure,48,0.407,2024,leaderboard reference,SaProt,True,False
+ESM-C (300M),Single sequence,49,0.406,2024,"ESM Cambrian release, December 2024",ESM-C,False,False
+ESM2 (3B),Single sequence,50,0.406,2023,leaderboard reference,ESM2,False,False
+ESM-C (600M),Single sequence,51,0.405,2024,"ESM Cambrian release, December 2024",ESM-C,False,False
+ESM2 (15B),Single sequence,52,0.4,2023,leaderboard reference,ESM2,False,False
+MIF-ST,Single sequence & Structure,53,0.4,2023,leaderboard reference,MIF,True,False
+xTrimoPGLM-3B-MLM,Single sequence,54,0.399,2025,leaderboard reference,xTrimoPGLM,False,False
+xTrimoPGLM-10B-MLM,Single sequence,55,0.396,2025,leaderboard reference,xTrimoPGLM,False,False
+EVmutation,MSA,56,0.395,2017,leaderboard reference,EVmutation,False,True
+ESM-1b,Single sequence,57,0.394,2019,leaderboard reference,ESM-1b,False,False
+VESPAl,Single sequence,58,0.393,2021,leaderboard reference,VESPA,False,False
+Progen3 3B,Single sequence,59,0.392,2025,leaderboard reference,Progen3,False,False
+Progen2 XL,Single sequence,60,0.391,2022,leaderboard reference,Progen2,False,False
+Progen3 1B,Single sequence,61,0.389,2025,leaderboard reference,Progen3,False,False
+ESM2 (150M),Single sequence,62,0.387,2023,leaderboard reference,ESM2,False,False
+MIF,Structure,63,0.383,2023,leaderboard reference,MIF,True,False
+Progen2 L,Single sequence,64,0.38,2022,leaderboard reference,Progen2,False,False
+Progen2 M,Single sequence,65,0.38,2022,leaderboard reference,Progen2,False,False
+xTrimoPGLM-1B-MLM,Single sequence,66,0.379,2025,leaderboard reference,xTrimoPGLM,False,False
+Progen2 Base,Single sequence,67,0.378,2022,leaderboard reference,Progen2,False,False
+Tranception L no retrieval,Single sequence,68,0.374,2022,leaderboard reference,Tranception,False,False
+ESM-1v (single),Single sequence,69,0.374,2021,leaderboard reference,ESM-1v,False,False
+Wavenet,MSA,70,0.373,2021,leaderboard reference,Wavenet,False,True
+RITA XL,Single sequence,71,0.373,2022,leaderboard reference,RITA,False,False
+CARP (640M),Single sequence,72,0.369,2023,leaderboard reference,CARP,False,False
+RITA L,Single sequence,73,0.366,2022,leaderboard reference,RITA,False,False
+xTrimoPGLM-100B-int4,Single sequence,74,0.364,2025,leaderboard reference,xTrimoPGLM,False,False
+Progen3 762m,Single sequence,75,0.364,2025,leaderboard reference,Progen3,False,False
+Site-Independent,MSA,76,0.359,2017,leaderboard reference,Site-Independent,False,True
+RITA M,Single sequence,77,0.35,2022,leaderboard reference,RITA,False,False
+Tranception M no retrieval,Single sequence,78,0.349,2022,leaderboard reference,Tranception,False,False
+Unirep evotuned,MSA,79,0.347,2019,leaderboard reference,Unirep,False,True
+Progen3 339m,Single sequence,80,0.347,2025,leaderboard reference,Progen3,False,False
+xTrimoPGLM-1B-CLM,Single sequence,81,0.343,2025,leaderboard reference,xTrimoPGLM,False,False
+Progen2 S,Single sequence,82,0.336,2022,leaderboard reference,Progen2,False,False
+CARP (76M),Single sequence,83,0.328,2023,leaderboard reference,CARP,False,False
+ESM2 (35M),Single sequence,84,0.321,2023,leaderboard reference,ESM2,False,False
+Progen3 219m,Single sequence,85,0.318,2025,leaderboard reference,Progen3,False,False
+MULAN,Single sequence & Structure,86,0.317,2024,leaderboard reference,MULAN,True,False
+RITA S,Single sequence,87,0.305,2022,leaderboard reference,RITA,False,False
+Tranception S no retrieval,Single sequence,88,0.303,2022,leaderboard reference,Tranception,False,False
+Progen3 112m,Single sequence,89,0.282,2025,leaderboard reference,Progen3,False,False
+CARP (38M),Single sequence,90,0.28,2023,leaderboard reference,CARP,False,False
+ProteinMPNN,Structure,91,0.257,2022,leaderboard reference,ProteinMPNN,True,False
+xTrimoPGLM-3B-CLM,Single sequence,92,0.233,2025,leaderboard reference,xTrimoPGLM,False,False
+ESM2 (8M),Single sequence,93,0.226,2023,leaderboard reference,ESM2,False,False
+Unirep,Single sequence,94,0.19,2019,leaderboard reference,Unirep,False,False
+ProtGPT2,Single sequence,95,0.188,2022,leaderboard reference,ProtGPT2,False,False
+CARP (600K),Single sequence,96,0.106,2023,leaderboard reference,CARP,False,False
+xTrimoPGLM-7B-CLM,Single sequence,97,0.102,2025,leaderboard reference,xTrimoPGLM,False,False

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.blg
+# author's private to-do list: keep it out of the public repository
+SUBMISSION_CHECKLIST.md

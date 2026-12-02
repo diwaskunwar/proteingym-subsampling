@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, the sampling panels or the results, please cite the manuscript below."
+title: "proteingym-subsampling: code, panels and results for 'How much of ProteinGym do you need?'"
+type: software
+authors:
+  - family-names: Kunwar
+    given-names: Diwas
+    email: diwas.kunwar@gmail.com
+    affiliation: "Independent researcher, Kathmandu, Nepal"
+repository-code: "https://github.com/diwaskunwar/proteingym-subsampling"
+license: MIT
+date-released: "2026-12-02"
+keywords:
+  - protein fitness prediction
+  - deep mutational scanning
+  - ProteinGym
+  - benchmark subsampling
+  - survey sampling
+preferred-citation:
+  type: unpublished
+  title: "How much of ProteinGym do you need? Subsampling a protein fitness benchmark with valid error bars"
+  authors:
+    - family-names: Kunwar
+      given-names: Diwas
+      email: diwas.kunwar@gmail.com
+  year: 2026
+  notes: "Preprint"
+  url: "https://github.com/diwaskunwar/proteingym-subsampling"

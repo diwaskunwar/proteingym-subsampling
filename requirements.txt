@@ -1,0 +1,10 @@
+# Full pipeline run on Python 3.13 with numpy 2.5, pandas 3.0, scipy 1.18, scikit-learn 1.9, matplotlib 3.11.
+# Test suite also passes on Python 3.10 with numpy 2.2, pandas 2.3, scipy 1.15, scikit-learn 1.7.
+# The lower bounds below are a guess; versions older than those two set-ups were not tried.
+# Building the PDF also needs pandoc, xelatex and bibtex, which are not Python packages.
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.3
+matplotlib>=3.8
+pytest>=7

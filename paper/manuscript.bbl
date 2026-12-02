@@ -1,0 +1,301 @@
+\begin{thebibliography}{32}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Fowler and Fields(2014)]{fowler2014deep}
+Douglas~M. Fowler and Stanley Fields.
+\newblock Deep mutational scanning: a new style of protein science.
+\newblock \emph{Nature Methods}, 11\penalty0 (8):\penalty0 801--807, 2014.
+\newblock \doi{10.1038/nmeth.3027}.
+
+\bibitem[Hopf et~al.(2017)Hopf, Ingraham, Poelwijk, Sch{\"a}rfe, Springer,
+  Sander, and Marks]{hopf2017mutation}
+Thomas~A. Hopf, John~B. Ingraham, Frank~J. Poelwijk, Charlotta P.~I.
+  Sch{\"a}rfe, Michael Springer, Chris Sander, and Debora~S. Marks.
+\newblock Mutation effects predicted from sequence co-variation.
+\newblock \emph{Nature Biotechnology}, 35\penalty0 (2):\penalty0 128--135,
+  2017.
+\newblock \doi{10.1038/nbt.3769}.
+
+\bibitem[Riesselman et~al.(2018)Riesselman, Ingraham, and
+  Marks]{riesselman2018deep}
+Adam~J. Riesselman, John~B. Ingraham, and Debora~S. Marks.
+\newblock Deep generative models of genetic variation capture the effects of
+  mutations.
+\newblock \emph{Nature Methods}, 15\penalty0 (10):\penalty0 816--822, 2018.
+\newblock \doi{10.1038/s41592-018-0138-4}.
+
+\bibitem[Meier et~al.(2021)Meier, Rao, Verkuil, Liu, Sercu, and
+  Rives]{meier2021language}
+Joshua Meier, Roshan Rao, Robert Verkuil, Jason Liu, Tom Sercu, and Alex Rives.
+\newblock Language models enable zero-shot prediction of the effects of
+  mutations on protein function.
+\newblock In \emph{Advances in Neural Information Processing Systems},
+  volume~34, pages 29287--29303, 2021.
+\newblock URL
+  \url{https://proceedings.neurips.cc/paper/2021/hash/f51338d736f95dd42427296047067694-Abstract.html}.
+
+\bibitem[Notin et~al.(2023)Notin, Kollasch, Ritter, van Niekerk, Paul, Spinner,
+  Rollins, Shaw, Orenbuch, Weitzman, Frazer, Dias, Franceschi, Gal, and
+  Marks]{notin2023proteingym}
+Pascal Notin, Aaron Kollasch, Daniel Ritter, Lood van Niekerk, Steffanie Paul,
+  Han Spinner, Nathan Rollins, Ada Shaw, Rose Orenbuch, Ruben Weitzman,
+  Jonathan Frazer, Mafalda Dias, Dinko Franceschi, Yarin Gal, and Debora Marks.
+\newblock {ProteinGym}: Large-scale benchmarks for protein fitness prediction
+  and design.
+\newblock In \emph{Advances in Neural Information Processing Systems},
+  volume~36, pages 64331--64379, 2023.
+\newblock \doi{10.52202/075280-2810}.
+\newblock Datasets and Benchmarks Track. Data release v1.3:
+  \url{https://doi.org/10.5281/zenodo.15293562}.
+
+\bibitem[Notin et~al.(2022)Notin, Dias, Frazer, Marchena-Hurtado, Gomez, Marks,
+  and Gal]{notin2022tranception}
+Pascal Notin, Mafalda Dias, Jonathan Frazer, Javier Marchena-Hurtado, Aidan~N.
+  Gomez, Debora Marks, and Yarin Gal.
+\newblock Tranception: Protein fitness prediction with autoregressive
+  transformers and inference-time retrieval.
+\newblock In \emph{Proceedings of the 39th International Conference on Machine
+  Learning}, volume 162 of \emph{Proceedings of Machine Learning Research},
+  pages 16990--17017. PMLR, 2022.
+\newblock URL \url{https://proceedings.mlr.press/v162/notin22a.html}.
+
+\bibitem[Tan et~al.(2026)Tan, Tian, Sun, Zhong, Li, Yu, Dong, and
+  Hong]{tan2026harness}
+Yang Tan, Qijia Tian, Gangyu Sun, Bozitao Zhong, Mingchen Li, Yuanxi Yu,
+  Nanqing Dong, and Liang Hong.
+\newblock A general harness for protein foundation model fitness prediction.
+\newblock arXiv preprint arXiv:2609.34654, 2026.
+\newblock URL \url{https://arxiv.org/abs/2609.34654}.
+
+\bibitem[Arora et~al.(2026)Arora, Chen, Du, Marks, and Church]{arora2026pgllm}
+Rohit Arora, Leo~Tianlai Chen, Melissa Du, Debora~S. Marks, and George~M.
+  Church.
+\newblock {PG-LLM}: Benchmarking general-purpose language models for protein
+  variant ranking.
+\newblock bioRxiv preprint, 2026.
+\newblock URL \url{https://doi.org/10.64898/2026.07.27.741045}.
+
+\bibitem[Dutta(2026)]{dutta2026proteingym}
+Nissan Dutta.
+\newblock Can {ProteinGym} scores support a model decision? {P}ower, rank
+  uncertainty and assay-design sensitivity on the zero-shot {DMS} substitution
+  benchmark.
+\newblock Technical note (draft), October 2026.
+\newblock URL \url{https://github.com/Nissan-Dutta/genesis}.
+\newblock Commit 0ea3f7e of 18 October 2026.
+
+\bibitem[Trivedi et~al.(2026)Trivedi, Nandam, Chilakapati, Jakkula, Majid, and
+  Mahajan]{trivedi2026split}
+Aarnav Trivedi, Saketh Nandam, Srujan Chilakapati, Pratyay Jakkula, Safwaan
+  Majid, and Arnav Mahajan.
+\newblock Split and aggregation sensitivity in the {ProteinGym} supervised
+  benchmark.
+\newblock Poster at the NeurIPS workshop ``AI and Science: Evolution or
+  Extinction?'', 2026.
+\newblock URL \url{https://neurips.cc/virtual/2026/165478}.
+
+\bibitem[Wang and Kollasch(2026)]{wang2026good}
+Yilan Wang and Aaron~W. Kollasch.
+\newblock Good filters, poor optimizers: Why {ProteinGym} leaderboard rankings
+  don't tell you which model to trust for protein optimization.
+\newblock Poster at the NeurIPS workshop ``AIDaR: AI Data Readiness for
+  Scientific Discovery'', 2026.
+\newblock URL \url{https://neurips.cc/virtual/2026/162343}.
+
+\bibitem[Perlitz et~al.(2024)Perlitz, Bandel, Gera, Arviv, Ein-Dor, Shnarch,
+  Slonim, Shmueli-Scheuer, and Choshen]{perlitz2024efficient}
+Yotam Perlitz, Elron Bandel, Ariel Gera, Ofir Arviv, Liat Ein-Dor, Eyal
+  Shnarch, Noam Slonim, Michal Shmueli-Scheuer, and Leshem Choshen.
+\newblock Efficient benchmarking (of language models).
+\newblock In \emph{Proceedings of the 2024 Conference of the North American
+  Chapter of the Association for Computational Linguistics: Human Language
+  Technologies (Volume 1: Long Papers)}, pages 2519--2536, Mexico City, Mexico,
+  2024. Association for Computational Linguistics.
+\newblock \doi{10.18653/v1/2024.naacl-long.139}.
+
+\bibitem[Vivek et~al.(2024)Vivek, Ethayarajh, Yang, and Kiela]{vivek2024anchor}
+Rajan Vivek, Kawin Ethayarajh, Diyi Yang, and Douwe Kiela.
+\newblock Anchor points: Benchmarking models with much fewer examples.
+\newblock In \emph{Proceedings of the 18th Conference of the European Chapter
+  of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  pages 1576--1601, St. Julian's, Malta, 2024. Association for Computational
+  Linguistics.
+\newblock \doi{10.18653/v1/2024.eacl-long.95}.
+
+\bibitem[{Maia Polo} et~al.(2024){Maia Polo}, Weber, Choshen, Sun, Xu, and
+  Yurochkin]{maiapolo2024tinybenchmarks}
+Felipe {Maia Polo}, Lucas Weber, Leshem Choshen, Yuekai Sun, Gongjun Xu, and
+  Mikhail Yurochkin.
+\newblock {tinyBenchmarks}: evaluating {LLMs} with fewer examples.
+\newblock In \emph{Proceedings of the 41st International Conference on Machine
+  Learning}, volume 235 of \emph{Proceedings of Machine Learning Research},
+  pages 34303--34326. PMLR, 2024.
+\newblock URL \url{https://proceedings.mlr.press/v235/maia-polo24a.html}.
+
+\bibitem[Cochran(1977)]{cochran1977sampling}
+William~G. Cochran.
+\newblock \emph{Sampling Techniques}.
+\newblock John Wiley \& Sons, New York, 3rd edition, 1977.
+\newblock ISBN 978-0-471-16240-7.
+
+\bibitem[S{\"a}rndal et~al.(1992)S{\"a}rndal, Swensson, and
+  Wretman]{sarndal1992model}
+Carl-Erik S{\"a}rndal, Bengt Swensson, and Jan Wretman.
+\newblock \emph{Model Assisted Survey Sampling}.
+\newblock Springer Series in Statistics. Springer-Verlag, New York, 1992.
+\newblock ISBN 978-0-387-97528-3.
+
+\bibitem[Neyman(1934)]{neyman1934two}
+Jerzy Neyman.
+\newblock On the two different aspects of the representative method: The method
+  of stratified sampling and the method of purposive selection.
+\newblock \emph{Journal of the Royal Statistical Society}, 97\penalty0
+  (4):\penalty0 558--625, 1934.
+\newblock \doi{10.2307/2342192}.
+
+\bibitem[Angelopoulos et~al.(2023)Angelopoulos, Bates, Fannjiang, Jordan, and
+  Zrnic]{angelopoulos2023prediction}
+Anastasios~N. Angelopoulos, Stephen Bates, Clara Fannjiang, Michael~I. Jordan,
+  and Tijana Zrnic.
+\newblock Prediction-powered inference.
+\newblock \emph{Science}, 382\penalty0 (6671):\penalty0 669--674, 2023.
+\newblock \doi{10.1126/science.adi6000}.
+
+\bibitem[Fogliato et~al.(2025)Fogliato, Patil, Monfort, and
+  Perona]{fogliato2024framework}
+Riccardo Fogliato, Pratik Patil, Mathew Monfort, and Pietro Perona.
+\newblock A framework for efficient model evaluation through stratification,
+  sampling, and estimation.
+\newblock In Ale{\v{s}} Leonardis, Elisa Ricci, Stefan Roth, Olga Russakovsky,
+  Torsten Sattler, and G{\"u}l Varol, editors, \emph{Computer Vision -- ECCV
+  2024}, volume 15146 of \emph{Lecture Notes in Computer Science}, pages
+  140--158, Cham, 2025. Springer.
+\newblock \doi{10.1007/978-3-031-73223-2_9}.
+
+\bibitem[Livesey and Marsh(2020)]{livesey2020using}
+Benjamin~J. Livesey and Joseph~A. Marsh.
+\newblock Using deep mutational scanning to benchmark variant effect predictors
+  and identify disease mutations.
+\newblock \emph{Molecular Systems Biology}, 16\penalty0 (7):\penalty0 e9380,
+  2020.
+\newblock \doi{10.15252/msb.20199380}.
+
+\bibitem[Livesey and Marsh(2023)]{livesey2023updated}
+Benjamin~J. Livesey and Joseph~A. Marsh.
+\newblock Updated benchmarking of variant effect predictors using deep
+  mutational scanning.
+\newblock \emph{Molecular Systems Biology}, 19\penalty0 (8):\penalty0 e11474,
+  2023.
+\newblock \doi{10.15252/msb.202211474}.
+
+\bibitem[Livesey and Marsh(2025)]{livesey2025variant}
+Benjamin~J. Livesey and Joseph~A. Marsh.
+\newblock Variant effect predictor correlation with functional assays is
+  reflective of clinical classification performance.
+\newblock \emph{Genome Biology}, 26:\penalty0 104, 2025.
+\newblock \doi{10.1186/s13059-025-03575-w}.
+
+\bibitem[MacKinnon and White(1985)]{mackinnon1985some}
+James~G. MacKinnon and Halbert White.
+\newblock Some heteroskedasticity-consistent covariance matrix estimators with
+  improved finite sample properties.
+\newblock \emph{Journal of Econometrics}, 29\penalty0 (3):\penalty0 305--325,
+  1985.
+\newblock \doi{10.1016/0304-4076(85)90158-7}.
+
+\bibitem[Miller(2024)]{miller2024adding}
+Evan Miller.
+\newblock Adding error bars to evals: A statistical approach to language model
+  evaluations.
+\newblock arXiv preprint arXiv:2411.00640, 2024.
+\newblock URL \url{https://arxiv.org/abs/2411.00640}.
+
+\bibitem[Harris et~al.(2020)Harris, Millman, van~der Walt, Gommers, Virtanen,
+  Cournapeau, Wieser, Taylor, Berg, Smith, Kern, Picus, Hoyer, van Kerkwijk,
+  Brett, Haldane, del R{\'i}o, Wiebe, Peterson, G{\'e}rard-Marchant, Sheppard,
+  Reddy, Weckesser, Abbasi, Gohlke, and Oliphant]{harris2020array}
+Charles~R. Harris, K.~Jarrod Millman, St{\'e}fan~J. van~der Walt, Ralf Gommers,
+  Pauli Virtanen, David Cournapeau, Eric Wieser, Julian Taylor, Sebastian Berg,
+  Nathaniel~J. Smith, Robert Kern, Matti Picus, Stephan Hoyer, Marten~H. van
+  Kerkwijk, Matthew Brett, Allan Haldane, Jaime~Fern{\'a}ndez del R{\'i}o, Mark
+  Wiebe, Pearu Peterson, Pierre G{\'e}rard-Marchant, Kevin Sheppard, Tyler
+  Reddy, Warren Weckesser, Hameer Abbasi, Christoph Gohlke, and Travis~E.
+  Oliphant.
+\newblock Array programming with {NumPy}.
+\newblock \emph{Nature}, 585\penalty0 (7825):\penalty0 357--362, 2020.
+\newblock \doi{10.1038/s41586-020-2649-2}.
+
+\bibitem[McKinney(2010)]{mckinney2010data}
+Wes McKinney.
+\newblock Data structures for statistical computing in {Python}.
+\newblock In St{\'e}fan van~der Walt and Jarrod Millman, editors,
+  \emph{Proceedings of the 9th Python in Science Conference}, pages 56--61,
+  2010.
+\newblock \doi{10.25080/Majora-92bf1922-00a}.
+
+\bibitem[Virtanen et~al.(2020)Virtanen, Gommers, Oliphant, Haberland, Reddy,
+  Cournapeau, Burovski, Peterson, Weckesser, Bright, van~der Walt, Brett,
+  Wilson, Millman, Mayorov, Nelson, Jones, Kern, Larson, Carey, Polat, Feng,
+  Moore, VanderPlas, Laxalde, Perktold, Cimrman, Henriksen, Quintero, Harris,
+  Archibald, Ribeiro, Pedregosa, van Mulbregt, and {SciPy 1.0
+  Contributors}]{virtanen2020scipy}
+Pauli Virtanen, Ralf Gommers, Travis~E. Oliphant, Matt Haberland, Tyler Reddy,
+  David Cournapeau, Evgeni Burovski, Pearu Peterson, Warren Weckesser, Jonathan
+  Bright, St{\'e}fan~J. van~der Walt, Matthew Brett, Joshua Wilson, K.~Jarrod
+  Millman, Nikolay Mayorov, Andrew R.~J. Nelson, Eric Jones, Robert Kern, Eric
+  Larson, C.~J. Carey, {\.I}lhan Polat, Yu~Feng, Eric~W. Moore, Jake
+  VanderPlas, Denis Laxalde, Josef Perktold, Robert Cimrman, Ian Henriksen,
+  E.~A. Quintero, Charles~R. Harris, Anne~M. Archibald, Ant{\^o}nio~H. Ribeiro,
+  Fabian Pedregosa, Paul van Mulbregt, and {SciPy 1.0 Contributors}.
+\newblock {SciPy} 1.0: fundamental algorithms for scientific computing in
+  {Python}.
+\newblock \emph{Nature Methods}, 17\penalty0 (3):\penalty0 261--272, 2020.
+\newblock \doi{10.1038/s41592-019-0686-2}.
+
+\bibitem[Pedregosa et~al.(2011)Pedregosa, Varoquaux, Gramfort, Michel, Thirion,
+  Grisel, Blondel, Prettenhofer, Weiss, Dubourg, Vanderplas, Passos,
+  Cournapeau, Brucher, Perrot, and Duchesnay]{pedregosa2011scikit}
+Fabian Pedregosa, Ga{\"e}l Varoquaux, Alexandre Gramfort, Vincent Michel,
+  Bertrand Thirion, Olivier Grisel, Mathieu Blondel, Peter Prettenhofer, Ron
+  Weiss, Vincent Dubourg, Jake Vanderplas, Alexandre Passos, David Cournapeau,
+  Matthieu Brucher, Matthieu Perrot, and {\'E}douard Duchesnay.
+\newblock Scikit-learn: Machine learning in {Python}.
+\newblock \emph{Journal of Machine Learning Research}, 12\penalty0
+  (85):\penalty0 2825--2830, 2011.
+\newblock URL \url{http://jmlr.org/papers/v12/pedregosa11a.html}.
+
+\bibitem[Hunter(2007)]{hunter2007matplotlib}
+John~D. Hunter.
+\newblock Matplotlib: A {2D} graphics environment.
+\newblock \emph{Computing in Science \& Engineering}, 9\penalty0 (3):\penalty0
+  90--95, 2007.
+\newblock \doi{10.1109/MCSE.2007.55}.
+
+\bibitem[Kish(1965)]{kish1965survey}
+Leslie Kish.
+\newblock \emph{Survey Sampling}.
+\newblock John Wiley \& Sons, New York, 1965.
+\newblock ISBN 0-471-48900-X.
+
+\bibitem[Tsuboyama et~al.(2023)Tsuboyama, Dauparas, Chen, Laine, {Mohseni
+  Behbahani}, Weinstein, Mangan, Ovchinnikov, and Rocklin]{tsuboyama2023mega}
+Kotaro Tsuboyama, Justas Dauparas, Jonathan Chen, Elodie Laine, Yasser {Mohseni
+  Behbahani}, Jonathan~J. Weinstein, Niall~M. Mangan, Sergey Ovchinnikov, and
+  Gabriel~J. Rocklin.
+\newblock Mega-scale experimental analysis of protein folding stability in
+  biology and design.
+\newblock \emph{Nature}, 620\penalty0 (7973):\penalty0 434--444, 2023.
+\newblock \doi{10.1038/s41586-023-06328-6}.
+
+\bibitem[Olson et~al.(2014)Olson, Wu, and Sun]{olson2014comprehensive}
+C.~Anders Olson, Nicholas~C. Wu, and Ren Sun.
+\newblock A comprehensive biophysical description of pairwise epistasis
+  throughout an entire protein domain.
+\newblock \emph{Current Biology}, 24\penalty0 (22):\penalty0 2643--2651, 2014.
+\newblock \doi{10.1016/j.cub.2014.09.072}.
+
+\end{thebibliography}

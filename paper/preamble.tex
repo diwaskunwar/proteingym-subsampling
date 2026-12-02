@@ -1,0 +1,16 @@
+% Layout helpers for the pandoc build of manuscript.md
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{float}
+\floatplacement{figure}{H}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf}
+\renewcommand{\arraystretch}{1.15}
+\AtBeginEnvironment{longtable}{\footnotesize}
+\setlength{\tabcolsep}{4pt}
+\usepackage{etoolbox}
+% DOIs in the reference list: clickable, and safe for underscores and brackets
+\usepackage{url}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\nolinkurl{doi:#1}}}
+\AtBeginDocument{\setlength{\bibsep}{3pt plus 1pt}}
